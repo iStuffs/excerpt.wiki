@@ -44,3 +44,18 @@ git push origin master
 cd chemin/vers/votre/repertoire
 git clone https://github.com/iStuffs/excerpt.git
 ```
+
+## création d'une branche
+
+Créer une branche et se placer dessus
+
+```bash
+git checkout -b ma-branche
+```
+
+équivalant de
+
+```bash
+git branch ma-branche
+git checkout ma-branche
+```
